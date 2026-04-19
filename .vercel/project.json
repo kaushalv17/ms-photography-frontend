@@ -1,0 +1,16 @@
+{
+  "projectId": "prj_un7Lnvo5yabcrnpTTjRaCKEWqgv0",
+  "orgId": "team_NkosMRgIioXZFF0w7rhSQAmy",
+  "projectName": "ms-photography",
+  "settings": {
+    "createdAt": 1775724366103,
+    "framework": "nextjs",
+    "devCommand": null,
+    "installCommand": null,
+    "buildCommand": null,
+    "outputDirectory": null,
+    "rootDirectory": null,
+    "directoryListing": false,
+    "nodeVersion": "24.x"
+  }
+}

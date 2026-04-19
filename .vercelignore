@@ -1,0 +1,22 @@
+# Large binary test assets
+Styles/
+test-image.png
+
+# Test scripts
+test-predict.ts
+test-upscale.ts
+test-url.ts
+verify-endpoint.ts
+list-models.ts
+
+# Debug logs
+firebase-debug.log
+firebase-debug.log*
+
+# Build artifacts and technical metadata
+.next/
+node_modules/
+.vercel/
+.git/
+.vscode/
+tsconfig.tsbuildinfo

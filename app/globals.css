@@ -1,0 +1,156 @@
+@import "tailwindcss";
+@source "../app/**/*.{ts,tsx}";
+
+
+@theme {
+  --color-studio-blue: #3b82f6;
+  --color-studio-indigo: #6366f1;
+  --color-studio-teal: #14b8a6;
+  --color-studio-dark: #050507;
+  --color-studio-zinc: #09090b;
+  --color-gold-400: #fbbf24;
+  --color-gold-500: #f59e0b;
+  --color-accent: #3b82f6;
+}
+
+:root {
+  --studio-bg: #050507;
+  --studio-card-bg: rgba(9, 9, 11, 0.5);
+  --studio-border: rgba(255, 255, 255, 0.05);
+  --studio-accent: #3b82f6;
+  --studio-glow: rgba(59, 130, 246, 0.2);
+  --glass-border: rgba(255, 255, 255, 0.08);
+}
+
+body {
+  background-color: var(--studio-bg);
+  color: #f1f5f9;
+  min-height: 100vh;
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+  font-family: var(--font-inter), system-ui, sans-serif;
+  letter-spacing: -0.01em;
+}
+
+/* Premium Typography Enhancement */
+h1, h2, h3 {
+  letter-spacing: -0.05em;
+  text-rendering: optimizeLegibility;
+}
+
+/* Elite Glassmorphism System */
+.glass-card {
+  background: linear-gradient(135deg, rgba(15, 15, 20, 0.7) 0%, rgba(5, 5, 10, 0.7) 100%);
+  backdrop-filter: blur(50px) saturate(200%);
+  border: 1px solid var(--glass-border);
+  box-shadow: 
+    0 4px 24px -1px rgba(0, 0, 0, 1),
+    0 0 0 1px rgba(255, 255, 255, 0.02) inset;
+  transition: all 0.4s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.glass-card:hover {
+  border-color: rgba(255, 255, 255, 0.15);
+  background: linear-gradient(135deg, rgba(20, 20, 25, 0.7) 0%, rgba(10, 10, 15, 0.7) 100%);
+}
+
+.glass-input {
+  background: rgba(0, 0, 0, 0.4);
+  border: 1px solid var(--studio-border);
+  backdrop-filter: blur(20px);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 4px 20px -5px rgba(0, 0, 0, 0.5);
+}
+
+.glass-input:focus {
+  border-color: rgba(59, 130, 246, 0.4);
+  background: rgba(0, 0, 0, 0.6);
+  box-shadow: 0 0 30px -5px rgba(59, 130, 246, 0.3);
+  outline: none;
+}
+
+/* Professional Glows & Effects */
+.studio-glow {
+  box-shadow: 0 0 50px -15px var(--studio-glow);
+}
+
+.studio-glow-text {
+  text-shadow: 0 0 20px rgba(59, 130, 246, 0.5);
+}
+
+/* Modern Shutter Animation */
+@keyframes shutter-ring {
+  0% { box-shadow: 0 0 0 0 rgba(255, 255, 255, 0.2); }
+  70% { box-shadow: 0 0 0 20px rgba(255, 255, 255, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(255, 255, 255, 0); }
+}
+
+.animate-shutter-ring {
+  animation: shutter-ring 2s infinite;
+}
+
+@keyframes grid-move {
+  0% { transform: translateY(0); }
+  100% { transform: translateY(40px); }
+}
+
+.studio-grid {
+  background-image: linear-gradient(to right, rgba(255, 255, 255, 0.02) 1px, transparent 1px),
+                    linear-gradient(to bottom, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
+  background-size: 40px 40px;
+  mask-image: radial-gradient(circle at center, black, transparent 80%);
+}
+
+/* --- Style Library Utilities --- */
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.preset-card {
+  transition: all 0.5s cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+.preset-card:hover {
+  transform: translateY(-8px) scale(1.02);
+  background-color: rgba(59, 130, 246, 0.15);
+  border-color: rgba(59, 130, 246, 0.4);
+}
+
+.preset-card.active {
+  background-color: rgba(59, 130, 246, 0.25);
+  border-color: rgba(59, 130, 246, 0.8);
+  box-shadow: 0 0 30px rgba(59, 130, 246, 0.3);
+}
+
+.preset-icon-container {
+  transition: all 0.5s ease;
+}
+
+.preset-card:hover .preset-icon-container {
+  transform: scale(1.1) rotate(5deg);
+}
+
+/* Refined Scrollbar */
+::-webkit-scrollbar {
+  width: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: #050507;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
